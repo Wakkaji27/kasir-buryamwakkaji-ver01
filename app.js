@@ -1,5 +1,5 @@
 // GANTI DENGAN URL WEB APP GOOGLE APPS SCRIPT ANDA
-const API_URL = 'https://script.google.com/macros/s/PASTE_URL_DEPLOY_ANDA_DISINI/exec';
+const API_URL = 'https://script.google.com/macros/s/AKfycbwRyLFKkP2KetaRoB8P7Pnxw5FmHn5naQBLzDGvXRQ/dev/exec';
 
 let menuList = [];
 let cart = [];
